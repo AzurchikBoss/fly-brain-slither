@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Drosophila 783 — Slither.io",
+  "version": "1.1.0",
+  "description": "Live 138,639-neuron Drosophila melanogaster (FlyWire v783) connectome controller for Slither.io",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://slither.io/*",
+        "*://*.slither.io/*",
+        "*://slither.com/*",
+        "*://*.slither.com/*"
+      ],
+      "js": ["brain_asset.js", "fly_bridge.js"],
+      "world": "MAIN",
+      "run_at": "document_idle"
+    }
+  ]
+}

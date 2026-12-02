@@ -1,0 +1,16 @@
+# Isolated Python environment & caches
+.venv/
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+
+# FlyWire connectome data (>100 MB parquet, cloned via setup)
+fly-brain/
+
+# Local runtime flight-recorder logs
+runs_log.txt
+
+# OS artifacts
+.DS_Store
+Thumbs.db
