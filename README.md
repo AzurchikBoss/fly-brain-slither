@@ -52,7 +52,7 @@ The browser extension also renders a minimal right-side telemetry overlay showin
 ### 1. Setup (Windows)
 
 ```bash
-git clone https://github.com/aivahno60-star/fly-brain-slither.git
+git clone https://github.com/AzurchikBoss/fly-brain-slither.git
 cd fly-brain-slither
 setup.bat
 ```
